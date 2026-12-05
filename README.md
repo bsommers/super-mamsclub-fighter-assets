@@ -29,6 +29,9 @@ CC-BY-4.0 (colbdysseus/assets/meshy/LICENSE.md; credit in [ATTRIBUTION.md](ATTRI
 Tripper Dipper, Toilet Hat) are self-owned CC0. The factory's public-release gate (`library.license-audit`) still wants the owner's
 `verifiedBy` sign-off on the assets copied from other libraries: `factory library.license-set ... confirm:true`.
 
+The validator code in `tools/library/` (from game-factory) is licensed Apache-2.0, see [tools/library/LICENSE](tools/library/LICENSE).
+The asset licences above apply to `assets/` only.
+
 ## Layout and tools
 ```
 library.json            manifest (formatVersion 2, model assets, raised per-file cap for the 45 MB Pete source)
