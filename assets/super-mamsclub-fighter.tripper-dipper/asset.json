@@ -1,0 +1,85 @@
+{
+  "author": "bsommers",
+  "contentId": "49bc3f9da491a930489e974b8b841bfd049c7867fcf9bf997d4faf274d7fd2e4",
+  "description": "Tripper Dipper: Brown tabby cat hero in a green-and-black suit, green domino mask, white gloves and an original glowing ring emblem. skinned skinned rig, 1.68 m tall, faces +Z, clips idle, walk, win",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "7bae9043f9805423b15c052fa211053c3dd63e86acffa3e416a9857e22cbf174",
+      "bytes": 990
+    },
+    {
+      "path": "preview.png",
+      "sha256": "c3350d98e4737056152d7d12c4abc2089c14734971a6baa6ac874a27bf88eacd",
+      "bytes": 63974
+    },
+    {
+      "path": "tripper-dipper.glb",
+      "sha256": "8af5748040c71b5fa635506ea888e2b518c465f78659fd7eb7e3daaba51ce0d7",
+      "bytes": 1001812
+    },
+    {
+      "path": "views/pose.png",
+      "sha256": "269a43050f86cf1ce6284ac783e9fa4c31fab26bfb0a4304a0ae5dadbf0dbce7",
+      "bytes": 63091
+    }
+  ],
+  "format": "glb",
+  "hash": "49bc3f9da491a930489e974b8b841bfd049c7867fcf9bf997d4faf274d7fd2e4",
+  "id": "super-mamsclub-fighter.tripper-dipper",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Procedural model built by game-factory build-character-glb.mjs from tools/assets/specs/tripper-dipper.json (original, CC0; the ring emblem is original)"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "self-owned"
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 1.2,
+        "file": "tripper-dipper.glb",
+        "name": "idle"
+      },
+      {
+        "duration": 1,
+        "file": "tripper-dipper.glb",
+        "name": "walk"
+      },
+      {
+        "duration": 1.6,
+        "file": "tripper-dipper.glb",
+        "name": "win"
+      }
+    ],
+    "format": "glb",
+    "materials": 16,
+    "rig": {
+      "bones": 20,
+      "skeletonHash": "1b90db0abbc67d1f6eed3cfc63c957258011b3b668ea1cc96bcce45f7405cc55",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 25720,
+    "verts": 15090
+  },
+  "name": "Tripper Dipper",
+  "provenance": {
+    "source": "tools/assets/specs/tripper-dipper.json via game-factory build-character-glb.mjs"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "procedural",
+    "rig:skinned",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.2",
+  "preview": "preview.png"
+}

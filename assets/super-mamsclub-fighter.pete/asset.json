@@ -1,0 +1,90 @@
+{
+  "author": "bsommers",
+  "contentId": "4ad10d544687bebe40ad0852cb207389ea1d1db7709ae6505a38ff1ce50e981f",
+  "description": "Perring Parkway Pete: rigify skinned rig, 1.7 m tall, faces +Z, clips Running, Walking, Boxing_Practice",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "e5b81efe9cd37dcfd737ed5df68093606afd652db5c475839fcf46f8f2976e31",
+      "bytes": 1025
+    },
+    {
+      "path": "pete.glb",
+      "sha256": "c3aca7e0f3e03011b4a0af60c7aae5e07e03fc5bb1b6522b33badfc4108271af",
+      "bytes": 45316540
+    },
+    {
+      "path": "preview.png",
+      "sha256": "ad0a74b71c305000aa326e403e554ce9b2e7adf6bb5099cf9db4b773974bb155",
+      "bytes": 109547
+    },
+    {
+      "path": "views/pose.png",
+      "sha256": "f2486cc1cb880c5c29fba89f47f6ea0309abc16026ff6785ab29f48a0bf6325d",
+      "bytes": 102097
+    }
+  ],
+  "format": "glb",
+  "hash": "4ad10d544687bebe40ad0852cb207389ea1d1db7709ae6505a38ff1ce50e981f",
+  "id": "super-mamsclub-fighter.pete",
+  "license": "CC-BY-4.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "colbdysseus/assets/meshy/LICENSE.md: CC-BY-4.0. Attribution: character model by Bill Sommers, generated with Meshy AI from the author's artwork"
+    ],
+    "redistribute": true,
+    "spdx": "CC-BY-4.0",
+    "status": "verified",
+    "attribution": {
+      "required": true,
+      "text": "Character model by Bill Sommers, generated with Meshy AI from the author's artwork. CC-BY-4.0.",
+      "url": "https://github.com/bsommers/colbdysseus"
+    }
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 0.633,
+        "file": "pete.glb",
+        "name": "Running"
+      },
+      {
+        "duration": 1.033,
+        "file": "pete.glb",
+        "name": "Walking"
+      },
+      {
+        "duration": 6.833,
+        "file": "pete.glb",
+        "name": "Boxing_Practice"
+      }
+    ],
+    "format": "glb",
+    "materials": 1,
+    "rig": {
+      "bones": 58,
+      "skeletonHash": "83733086d62c7f01bac1f182257a619ccfa602101da37db513f7f6adb9292426",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 9686,
+    "verts": 18556
+  },
+  "name": "Perring Parkway Pete",
+  "provenance": {
+    "source": "colbdysseus/assets/meshy/Meshy_AI_Parkway_Pete_Remeshed_20261121_animated_blender_rigify_basic_human_All_animation.glb"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "imported",
+    "rig:rigify",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.1",
+  "preview": "preview.png"
+}

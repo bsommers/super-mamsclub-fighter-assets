@@ -1,0 +1,85 @@
+{
+  "author": "bsommers",
+  "contentId": "e9cb80269330792f288f9dff50c5e60e3376a6c843cff656c2ccd310ff3b57a8",
+  "description": "Toilet Hat: Bald janitor-brawler in olive coveralls wearing a porcelain toilet as a hat; fights with a red plunger. skinned skinned rig, 1.8 m tall, faces +Z, clips idle, walk, win",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "9f0dcca13390c56f96516cd7ef92fadfd7e0c6645c273dc6974b4d6a8ac1ceaf",
+      "bytes": 1220
+    },
+    {
+      "path": "preview.png",
+      "sha256": "371e3aa2c0c034272f854c2c087c2f9ad3196addae53a3ce1330c4b333555742",
+      "bytes": 43628
+    },
+    {
+      "path": "toilet-hat.glb",
+      "sha256": "354c868b3fb517a9e55d37e0a30139e311cf6402f55cacf7e70cc57152a542bf",
+      "bytes": 1010440
+    },
+    {
+      "path": "views/pose.png",
+      "sha256": "682bf9de20120ac9e8894f883cbde873744b99a373c90bfdb9483fbbffb837b6",
+      "bytes": 42293
+    }
+  ],
+  "format": "glb",
+  "hash": "e9cb80269330792f288f9dff50c5e60e3376a6c843cff656c2ccd310ff3b57a8",
+  "id": "super-mamsclub-fighter.toilet-hat",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Procedural model built by game-factory build-character-glb.mjs from tools/assets/specs/toilet-hat.json (original, CC0)"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "self-owned"
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 1.2,
+        "file": "toilet-hat.glb",
+        "name": "idle"
+      },
+      {
+        "duration": 1,
+        "file": "toilet-hat.glb",
+        "name": "walk"
+      },
+      {
+        "duration": 1.6,
+        "file": "toilet-hat.glb",
+        "name": "win"
+      }
+    ],
+    "format": "glb",
+    "materials": 16,
+    "rig": {
+      "bones": 17,
+      "skeletonHash": "e368ed3ac534da80217440d39104cd981ea2c54b99b80fb496efc8c5f01f5f0b",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 27384,
+    "verts": 15736
+  },
+  "name": "Toilet Hat",
+  "provenance": {
+    "source": "tools/assets/specs/toilet-hat.json via game-factory build-character-glb.mjs"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "procedural",
+    "rig:skinned",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.2",
+  "preview": "preview.png"
+}

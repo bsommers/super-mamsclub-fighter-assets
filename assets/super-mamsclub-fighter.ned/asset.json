@@ -1,0 +1,85 @@
+{
+  "author": "bsommers",
+  "contentId": "aed697c4aba9cc21a8b249aece63582eee3cfc839b24dae9e12d849ff91372b7",
+  "description": "Ned the Pharmacist: mixamo skinned rig, 1.7 m tall, faces +Z, clips Running, Walking, All_Night_Dance",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "8716624d78439b2087ead79e5888f21c1b4b93873b7038f94a3a07c3c3696bf6",
+      "bytes": 1006
+    },
+    {
+      "path": "ned.glb",
+      "sha256": "67ee08d0831a4afc4c221478581c6efb0c8237ad4448f4353117cfd276ead0f9",
+      "bytes": 11678904
+    },
+    {
+      "path": "preview.png",
+      "sha256": "c7eb2ee3c712fa5ea92e4222c74f260591e97e3b4c8f098611a7cf52d886e88f",
+      "bytes": 106806
+    },
+    {
+      "path": "views/pose.png",
+      "sha256": "fef9d1da8f552e594343c8ec4dc14393debf39396bbdddfd38c95788326147e7",
+      "bytes": 94725
+    }
+  ],
+  "format": "glb",
+  "hash": "aed697c4aba9cc21a8b249aece63582eee3cfc839b24dae9e12d849ff91372b7",
+  "id": "super-mamsclub-fighter.ned",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Ned the Pharmacist model from pharma3D (owner bsommers); Mixamo rig and clips"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "self-owned"
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 0.633,
+        "file": "ned.glb",
+        "name": "Running"
+      },
+      {
+        "duration": 1.033,
+        "file": "ned.glb",
+        "name": "Walking"
+      },
+      {
+        "duration": 8.167,
+        "file": "ned.glb",
+        "name": "All_Night_Dance"
+      }
+    ],
+    "format": "glb",
+    "materials": 1,
+    "rig": {
+      "bones": 28,
+      "skeletonHash": "a64128b5eb281103f09dc62e5c3e59da4685007a4167035c0002c733f997a12b",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 17587,
+    "verts": 14719
+  },
+  "name": "Ned the Pharmacist",
+  "provenance": {
+    "source": "pharma3D/assets/chars/ned/ned_animated.glb"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "imported",
+    "rig:mixamo",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.2",
+  "preview": "preview.png"
+}

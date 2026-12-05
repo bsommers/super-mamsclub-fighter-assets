@@ -1,0 +1,85 @@
+{
+  "author": "bsommers",
+  "contentId": "1ce9d5a7df350dc899d5ac396a899b2d21cebeaaeb5b303a1061a4a4433a14a6",
+  "description": "Fatniss Colberdeen: skinned skinned rig, 0.6589 m tall, faces +Z, clips Idle, Run, Shoot",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "4cb10bd944ee1837064b132f81d7ce1de4eb32e833b3ead19244d65f87bbb93f",
+      "bytes": 873
+    },
+    {
+      "path": "fatniss.glb",
+      "sha256": "89739ab3b88c6eec8e4c8617463a5ccaaf4eb0f4e9f355dc2e5560afa55aa132",
+      "bytes": 1161300
+    },
+    {
+      "path": "preview.png",
+      "sha256": "beb9f90bcc57a20dcd9fb5d5f911665fb1bced5ad10875ef5e4b265bf01ec853",
+      "bytes": 72026
+    },
+    {
+      "path": "views/pose.png",
+      "sha256": "23a879a510fb60a8bb3d9cb5e145a0487af2987eebf6d75b959a60ce4fdffe39",
+      "bytes": 81688
+    }
+  ],
+  "format": "glb",
+  "hash": "1ce9d5a7df350dc899d5ac396a899b2d21cebeaaeb5b303a1061a4a4433a14a6",
+  "id": "super-mamsclub-fighter.fatniss",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Fatniss Colberdeen from cheesemageddon (cheesemageddon-assets, CC0-1.0, original work by the Cheesemageddon team)"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "verified"
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 1.9,
+        "file": "fatniss.glb",
+        "name": "Idle"
+      },
+      {
+        "duration": 0.767,
+        "file": "fatniss.glb",
+        "name": "Run"
+      },
+      {
+        "duration": 0.967,
+        "file": "fatniss.glb",
+        "name": "Shoot"
+      }
+    ],
+    "format": "glb",
+    "materials": 12,
+    "rig": {
+      "bones": 22,
+      "skeletonHash": "4b08c5988a93b38172a9ff50968943fc97b500096b9d721456008fdb2d402a68",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 29196,
+    "verts": 14891
+  },
+  "name": "Fatniss Colberdeen",
+  "provenance": {
+    "source": "cheesemageddon/assets/models/fatniss_colberdeen.glb"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "imported",
+    "rig:skinned",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.1",
+  "preview": "preview.png"
+}

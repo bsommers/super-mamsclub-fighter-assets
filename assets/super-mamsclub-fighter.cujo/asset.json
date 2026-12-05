@@ -1,0 +1,85 @@
+{
+  "author": "bsommers",
+  "contentId": "604346f3d5e64af68831e7530f74f08f1b8361efa38f7ccabf6ca36b6cac58a2",
+  "description": "Cujo: Caped tan mastiff hero, red cape, brown collar with a gold tag; fights standing on two legs. skinned skinned rig, 1.9 m tall, faces +Z, clips idle, walk, win",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "fd05b5116a099220f6d2b8fc8547a70e301fd42933de14894d4e955c9684e43d",
+      "bytes": 910
+    },
+    {
+      "path": "cujo.glb",
+      "sha256": "26776a9d46cb05b0fe8c449099b2ed5846172cdfb37b93c0911c2b8c4448ac02",
+      "bytes": 1332664
+    },
+    {
+      "path": "preview.png",
+      "sha256": "e56e49f355870518cf4bf3be0de1d440132b854ae498ea4278548e258857577a",
+      "bytes": 64414
+    },
+    {
+      "path": "views/pose.png",
+      "sha256": "d05603d9b38ef99959cb2d56acaa39e263d50dd1d741426ba87e6a4f0b52a814",
+      "bytes": 69248
+    }
+  ],
+  "format": "glb",
+  "hash": "604346f3d5e64af68831e7530f74f08f1b8361efa38f7ccabf6ca36b6cac58a2",
+  "id": "super-mamsclub-fighter.cujo",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Procedural model built by game-factory build-character-glb.mjs from tools/assets/specs/cujo.json (original, CC0)"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "self-owned"
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 1.2,
+        "file": "cujo.glb",
+        "name": "idle"
+      },
+      {
+        "duration": 1,
+        "file": "cujo.glb",
+        "name": "walk"
+      },
+      {
+        "duration": 1.6,
+        "file": "cujo.glb",
+        "name": "win"
+      }
+    ],
+    "format": "glb",
+    "materials": 13,
+    "rig": {
+      "bones": 22,
+      "skeletonHash": "075e8ed968e1a55c49f542d2dac603e6fbbe1092238faddc9f8e0a5add06cb54",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 34344,
+    "verts": 19567
+  },
+  "name": "Cujo",
+  "provenance": {
+    "source": "tools/assets/specs/cujo.json via game-factory build-character-glb.mjs"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "procedural",
+    "rig:skinned",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.2",
+  "preview": "preview.png"
+}

@@ -1,0 +1,312 @@
+{
+  "assets": [
+    {
+      "author": "bsommers",
+      "bytes": 1467236,
+      "description": "Cujo: Caped tan mastiff hero, red cape, brown collar with a gold tag; fights standing on two legs. skinned skinned rig, 1.9 m tall, faces +Z, clips idle, walk, win",
+      "descriptor": "assets/super-mamsclub-fighter.cujo/asset.json",
+      "format": "glb",
+      "hash": "604346f3d5e64af68831e7530f74f08f1b8361efa38f7ccabf6ca36b6cac58a2",
+      "id": "super-mamsclub-fighter.cujo",
+      "license": "CC0-1.0",
+      "licenseStatus": "self-owned",
+      "name": "Cujo",
+      "preview": "assets/super-mamsclub-fighter.cujo/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "procedural",
+        "rig:skinned",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.2"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 2592202,
+      "description": "Dumb Bunny: Unskinned part model (pose by pivoting the part nodes), 0.1848 m tall, faces +Z, no clips",
+      "descriptor": "assets/super-mamsclub-fighter.dumb-bunny/asset.json",
+      "format": "glb",
+      "hash": "35395185e724035b1264a5e9a815b0922ef23e7623ff281e429e96789928fd7f",
+      "id": "super-mamsclub-fighter.dumb-bunny",
+      "license": "CC0-1.0",
+      "licenseStatus": "verified",
+      "name": "Dumb Bunny",
+      "preview": "assets/super-mamsclub-fighter.dumb-bunny/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "imported",
+        "rig:parts",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.1"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 1315887,
+      "description": "Fatniss Colberdeen: skinned skinned rig, 0.6589 m tall, faces +Z, clips Idle, Run, Shoot",
+      "descriptor": "assets/super-mamsclub-fighter.fatniss/asset.json",
+      "format": "glb",
+      "hash": "1ce9d5a7df350dc899d5ac396a899b2d21cebeaaeb5b303a1061a4a4433a14a6",
+      "id": "super-mamsclub-fighter.fatniss",
+      "license": "CC0-1.0",
+      "licenseStatus": "verified",
+      "name": "Fatniss Colberdeen",
+      "preview": "assets/super-mamsclub-fighter.fatniss/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "imported",
+        "rig:skinned",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.1"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 485249,
+      "description": "Fencing Ferret: Unskinned part model (pose by pivoting the part nodes), 1.5347 m tall, faces +Z, no clips",
+      "descriptor": "assets/super-mamsclub-fighter.fencing-ferret/asset.json",
+      "format": "glb",
+      "hash": "345ad851adcde212782f862d491ec71cf82de7dc7b6d2b36a4f15f5f7ce5a140",
+      "id": "super-mamsclub-fighter.fencing-ferret",
+      "license": "CC0-1.0",
+      "licenseStatus": "verified",
+      "name": "Fencing Ferret",
+      "preview": "assets/super-mamsclub-fighter.fencing-ferret/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "imported",
+        "rig:parts",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.1"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 3999011,
+      "description": "Jesse: skinned skinned rig, 3.2825 m tall, faces -Z, clips idle, outro, special, summon_intro",
+      "descriptor": "assets/super-mamsclub-fighter.jesse/asset.json",
+      "format": "glb",
+      "hash": "b6c50150c5b65267c9cda51613dbe85f226142dcf4d0fa36831ed7ccd4aedbb7",
+      "id": "super-mamsclub-fighter.jesse",
+      "license": "CC0-1.0",
+      "licenseStatus": "verified",
+      "name": "Jesse",
+      "preview": "assets/super-mamsclub-fighter.jesse/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "imported",
+        "rig:skinned",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.2"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 1510199,
+      "description": "Kujo: Cujo's evil twin and final boss: darker brindle coat, black cape with a red lining, spiked collar, glowing red eyes, fangs. skinned skinned rig, 1.95 m tall, faces +Z, clips idle, walk, win",
+      "descriptor": "assets/super-mamsclub-fighter.kujo/asset.json",
+      "format": "glb",
+      "hash": "7540e1377c40782f1b68c87719a168256f08b42d46fd51e3242460735fd19b7a",
+      "id": "super-mamsclub-fighter.kujo",
+      "license": "CC0-1.0",
+      "licenseStatus": "self-owned",
+      "name": "Kujo",
+      "preview": "assets/super-mamsclub-fighter.kujo/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "procedural",
+        "rig:skinned",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.2"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 10100493,
+      "description": "Lady Melanie: rigify skinned rig, 1.7 m tall, faces +Z, clips Walking, Running, air_squat",
+      "descriptor": "assets/super-mamsclub-fighter.lady-melanie/asset.json",
+      "format": "glb",
+      "hash": "83a8c698301296157fcbf98bf95c4c274b5a609ca389681af11262b9188a68db",
+      "id": "super-mamsclub-fighter.lady-melanie",
+      "license": "CC-BY-4.0",
+      "licenseStatus": "verified",
+      "name": "Lady Melanie",
+      "preview": "assets/super-mamsclub-fighter.lady-melanie/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "imported",
+        "rig:rigify",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.1"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 11881441,
+      "description": "Ned the Pharmacist: mixamo skinned rig, 1.7 m tall, faces +Z, clips Running, Walking, All_Night_Dance",
+      "descriptor": "assets/super-mamsclub-fighter.ned/asset.json",
+      "format": "glb",
+      "hash": "aed697c4aba9cc21a8b249aece63582eee3cfc839b24dae9e12d849ff91372b7",
+      "id": "super-mamsclub-fighter.ned",
+      "license": "CC0-1.0",
+      "licenseStatus": "self-owned",
+      "name": "Ned the Pharmacist",
+      "preview": "assets/super-mamsclub-fighter.ned/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "imported",
+        "rig:mixamo",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.2"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 45529209,
+      "description": "Perring Parkway Pete: rigify skinned rig, 1.7 m tall, faces +Z, clips Running, Walking, Boxing_Practice",
+      "descriptor": "assets/super-mamsclub-fighter.pete/asset.json",
+      "format": "glb",
+      "hash": "4ad10d544687bebe40ad0852cb207389ea1d1db7709ae6505a38ff1ce50e981f",
+      "id": "super-mamsclub-fighter.pete",
+      "license": "CC-BY-4.0",
+      "licenseStatus": "verified",
+      "name": "Perring Parkway Pete",
+      "preview": "assets/super-mamsclub-fighter.pete/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "imported",
+        "rig:rigify",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.1"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 22197394,
+      "description": "Super Colby: rigify skinned rig, 1.7 m tall, faces +Z, clips Running, Walking, _360_Power_Spin_Jump, Angry_Stomp, air_squat",
+      "descriptor": "assets/super-mamsclub-fighter.super-colby/asset.json",
+      "format": "glb",
+      "hash": "30fe315d65130c19d2ffa8b42c2f92ee7de57e45fb9452d53ebdcbe6f01f8319",
+      "id": "super-mamsclub-fighter.super-colby",
+      "license": "CC-BY-4.0",
+      "licenseStatus": "verified",
+      "name": "Super Colby",
+      "preview": "assets/super-mamsclub-fighter.super-colby/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "imported",
+        "rig:rigify",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.3"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 1097581,
+      "description": "Toilet Hat: Bald janitor-brawler in olive coveralls wearing a porcelain toilet as a hat; fights with a red plunger. skinned skinned rig, 1.8 m tall, faces +Z, clips idle, walk, win",
+      "descriptor": "assets/super-mamsclub-fighter.toilet-hat/asset.json",
+      "format": "glb",
+      "hash": "e9cb80269330792f288f9dff50c5e60e3376a6c843cff656c2ccd310ff3b57a8",
+      "id": "super-mamsclub-fighter.toilet-hat",
+      "license": "CC0-1.0",
+      "licenseStatus": "self-owned",
+      "name": "Toilet Hat",
+      "preview": "assets/super-mamsclub-fighter.toilet-hat/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "procedural",
+        "rig:skinned",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.2"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 1129867,
+      "description": "Tripper Dipper: Brown tabby cat hero in a green-and-black suit, green domino mask, white gloves and an original glowing ring emblem. skinned skinned rig, 1.68 m tall, faces +Z, clips idle, walk, win",
+      "descriptor": "assets/super-mamsclub-fighter.tripper-dipper/asset.json",
+      "format": "glb",
+      "hash": "49bc3f9da491a930489e974b8b841bfd049c7867fcf9bf997d4faf274d7fd2e4",
+      "id": "super-mamsclub-fighter.tripper-dipper",
+      "license": "CC0-1.0",
+      "licenseStatus": "self-owned",
+      "name": "Tripper Dipper",
+      "preview": "assets/super-mamsclub-fighter.tripper-dipper/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "fighter",
+        "glb",
+        "procedural",
+        "rig:skinned",
+        "super-mamsclub-fighter"
+      ],
+      "type": "model",
+      "version": "1.0.2"
+    }
+  ],
+  "counts": {
+    "byType": {
+      "model": 12
+    },
+    "total": 12
+  },
+  "formatVersion": 1,
+  "library": {
+    "description": "Super Mams Club Fighter: the 12 rigged fighter GLBs (full-quality sources, merged clips, procedural Cujo/Kujo/Tripper Dipper) with previews",
+    "hash": "a7f38c9aef313f320a19ce6b693257b3db7ddb3b795917c7ba464802da7904e7",
+    "license": "CC0-1.0",
+    "name": "super-mamsclub-fighter-assets",
+    "tags": [
+      "3d",
+      "character",
+      "fighter",
+      "super-mamsclub-fighter"
+    ],
+    "version": "0.1.0"
+  }
+}

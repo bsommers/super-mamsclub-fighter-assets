@@ -1,0 +1,90 @@
+{
+  "author": "bsommers",
+  "contentId": "b6c50150c5b65267c9cda51613dbe85f226142dcf4d0fa36831ed7ccd4aedbb7",
+  "description": "Jesse: skinned skinned rig, 3.2825 m tall, faces -Z, clips idle, outro, special, summon_intro",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "918141ad694bcb490d8b1269e6e193bedcb68a5608f942dd94f676014c2e785c",
+      "bytes": 878
+    },
+    {
+      "path": "jesse.glb",
+      "sha256": "64b39486239718ec6bf712eb08c00018ac79dbc8a83c16e197f3df212b6f045e",
+      "bytes": 3874672
+    },
+    {
+      "path": "preview.png",
+      "sha256": "b0a7aaaf6b69957dbaa954b83dddeeb7bb3810ba59d47dd23aa2d19d2d2b884f",
+      "bytes": 53619
+    },
+    {
+      "path": "views/pose.png",
+      "sha256": "610f3d8714a80cea52c2d9ca46ac8ab6042f9bd327d74a47f184ff45944d6565",
+      "bytes": 69842
+    }
+  ],
+  "format": "glb",
+  "hash": "b6c50150c5b65267c9cda51613dbe85f226142dcf4d0fa36831ed7ccd4aedbb7",
+  "id": "super-mamsclub-fighter.jesse",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Jesse from cheesemageddon (cheesemageddon-assets, CC0-1.0, original work by the Cheesemageddon team)"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "verified"
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 3,
+        "file": "jesse.glb",
+        "name": "idle"
+      },
+      {
+        "duration": 1.5,
+        "file": "jesse.glb",
+        "name": "outro"
+      },
+      {
+        "duration": 2,
+        "file": "jesse.glb",
+        "name": "special"
+      },
+      {
+        "duration": 2.5,
+        "file": "jesse.glb",
+        "name": "summon_intro"
+      }
+    ],
+    "format": "glb",
+    "materials": 7,
+    "rig": {
+      "bones": 25,
+      "skeletonHash": "a04967769e2db69ee26f1fddc9b0761b93edf893265d6bfe8934a1f216337062",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 29468,
+    "verts": 20206
+  },
+  "name": "Jesse",
+  "provenance": {
+    "source": "cheesemageddon/assets/models/jesse.glb"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "imported",
+    "rig:skinned",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.2",
+  "preview": "preview.png"
+}

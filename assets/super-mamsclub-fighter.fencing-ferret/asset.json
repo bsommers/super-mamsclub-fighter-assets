@@ -1,0 +1,62 @@
+{
+  "author": "bsommers",
+  "contentId": "345ad851adcde212782f862d491ec71cf82de7dc7b6d2b36a4f15f5f7ce5a140",
+  "description": "Fencing Ferret: Unskinned part model (pose by pivoting the part nodes), 1.5347 m tall, faces +Z, no clips",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "e26182668c94d3e76f21e5445ac06c75f95fac21ff1bf1d0f6eac0c1b2cd7dca",
+      "bytes": 981
+    },
+    {
+      "path": "fencing-ferret.glb",
+      "sha256": "7aa1cae580717b86bd5d284367be477849b0b0e4e3114d100e2c56c507836189",
+      "bytes": 427512
+    },
+    {
+      "path": "preview.png",
+      "sha256": "87fd454ed867f9b11aa869e4e8bbae5e75daf006dc583b5094e9b684a10efc86",
+      "bytes": 56756
+    }
+  ],
+  "format": "glb",
+  "hash": "345ad851adcde212782f862d491ec71cf82de7dc7b6d2b36a4f15f5f7ce5a140",
+  "id": "super-mamsclub-fighter.fencing-ferret",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Fencing Ferret from dumb-bunny-assets (procedural, CC0-1.0, owner sign-off 2026-12-02); part nodes renamed for posing"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "verified"
+  },
+  "model": {
+    "format": "glb",
+    "materials": 14,
+    "rig": {
+      "bones": 0,
+      "skinned": false,
+      "type": "none"
+    },
+    "tris": 15642,
+    "verts": 9535
+  },
+  "name": "Fencing Ferret",
+  "provenance": {
+    "source": "dumb-bunny-assets/assets/dumb-bunny.fencing-ferret/fencing-ferret.glb"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "imported",
+    "rig:parts",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.1",
+  "preview": "preview.png"
+}

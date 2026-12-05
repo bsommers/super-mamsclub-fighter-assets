@@ -1,0 +1,24 @@
+{
+  "$schema": "tools/library/schemas/library.schema.json",
+  "formatVersion": 2,
+  "name": "super-mamsclub-fighter-assets",
+  "version": "0.1.0",
+  "license": "CC0-1.0",
+  "description": "Super Mams Club Fighter: the 12 rigged fighter GLBs (full-quality sources, merged clips, procedural Cujo/Kujo/Tripper Dipper) with previews",
+  "tags": [
+    "super-mamsclub-fighter",
+    "fighter",
+    "character",
+    "3d"
+  ],
+  "assetTypes": [
+    "model"
+  ],
+  "authors": [
+    "bsommers"
+  ],
+  "limits": {
+    "fileBytes": 67108864,
+    "libraryBytes": 1073741824
+  }
+}

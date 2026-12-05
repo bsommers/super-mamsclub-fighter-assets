@@ -1,0 +1,90 @@
+{
+  "author": "bsommers",
+  "contentId": "83a8c698301296157fcbf98bf95c4c274b5a609ca389681af11262b9188a68db",
+  "description": "Lady Melanie: rigify skinned rig, 1.7 m tall, faces +Z, clips Walking, Running, air_squat",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "159cbbd5fd654c14181f0c79604a1855751cff0e458d2f8183f98edea9bd42b3",
+      "bytes": 960
+    },
+    {
+      "path": "lady-melanie.glb",
+      "sha256": "f2559e1402fe9adda01eac5bfc501dc3d11757dd5b2f3552d14d4d7e406ff6f3",
+      "bytes": 9956044
+    },
+    {
+      "path": "preview.png",
+      "sha256": "b6d84b364c4e2ec9d5a2de685923010bb04911ef92c8bbb274f0c87da7d59e36",
+      "bytes": 74455
+    },
+    {
+      "path": "views/pose.png",
+      "sha256": "7063529fe0969168b44a8d51b13d1ebf3ff1a00e10c7ee498f647632e8a8f8cb",
+      "bytes": 69034
+    }
+  ],
+  "format": "glb",
+  "hash": "83a8c698301296157fcbf98bf95c4c274b5a609ca389681af11262b9188a68db",
+  "id": "super-mamsclub-fighter.lady-melanie",
+  "license": "CC-BY-4.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "colbdysseus/assets/meshy/LICENSE.md: CC-BY-4.0. Attribution: character model by Bill Sommers, generated with Meshy AI from the author's artwork"
+    ],
+    "redistribute": true,
+    "spdx": "CC-BY-4.0",
+    "status": "verified",
+    "attribution": {
+      "required": true,
+      "text": "Character model by Bill Sommers, generated with Meshy AI from the author's artwork. CC-BY-4.0.",
+      "url": "https://github.com/bsommers/colbdysseus"
+    }
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 1.033,
+        "file": "lady-melanie.glb",
+        "name": "Walking"
+      },
+      {
+        "duration": 0.633,
+        "file": "lady-melanie.glb",
+        "name": "Running"
+      },
+      {
+        "duration": 1.867,
+        "file": "lady-melanie.glb",
+        "name": "air_squat"
+      }
+    ],
+    "format": "glb",
+    "materials": 1,
+    "rig": {
+      "bones": 28,
+      "skeletonHash": "bd351f2437b6394de4e76e51b02ab3519f8b2b7dbe919fc3e537ec378ceb13f4",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 20666,
+    "verts": 17653
+  },
+  "name": "Lady Melanie",
+  "provenance": {
+    "source": "colbdysseus/assets/meshy/melanie_merged.glb"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "imported",
+    "rig:rigify",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.1",
+  "preview": "preview.png"
+}

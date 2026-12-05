@@ -1,0 +1,21 @@
+name: validate-library
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Validate library (schema, hashes, paths, dependencies)
+        run: node tools/library/validate-cli.mjs validate .
+      - name: INDEX is up to date
+        run: node tools/library/validate-cli.mjs index . --check
+      - name: License and attribution gate (public repos only)
+        if: ${{ !github.event.repository.private }}
+        run: node tools/library/validate-cli.mjs audit . --public

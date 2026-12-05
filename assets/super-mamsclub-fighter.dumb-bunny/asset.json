@@ -1,0 +1,62 @@
+{
+  "author": "bsommers",
+  "contentId": "35395185e724035b1264a5e9a815b0922ef23e7623ff281e429e96789928fd7f",
+  "description": "Dumb Bunny: Unskinned part model (pose by pivoting the part nodes), 0.1848 m tall, faces +Z, no clips",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "fc139fef1fd58905fe3bd7515c165c4df68ce02811bec1544a3abef3269aa3cc",
+      "bytes": 886
+    },
+    {
+      "path": "dumb-bunny.glb",
+      "sha256": "ebd8492adca3f57ff131f4ee4dcade8b0cc97629f0b7d757d66fac5177d42d4d",
+      "bytes": 2476876
+    },
+    {
+      "path": "preview.png",
+      "sha256": "d0270c4b57ef101755b176c2c48310afc6a3577a8e40e98945adea0c6768d17a",
+      "bytes": 114440
+    }
+  ],
+  "format": "glb",
+  "hash": "35395185e724035b1264a5e9a815b0922ef23e7623ff281e429e96789928fd7f",
+  "id": "super-mamsclub-fighter.dumb-bunny",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Dumb Bunny model from github.com/bsommers/dumb-bunny via dumb-bunny-assets (CC0-1.0, owner sign-off 2026-12-02)"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "verified"
+  },
+  "model": {
+    "format": "glb",
+    "materials": 3,
+    "rig": {
+      "bones": 0,
+      "skinned": false,
+      "type": "none"
+    },
+    "tris": 74656,
+    "verts": 37346
+  },
+  "name": "Dumb Bunny",
+  "provenance": {
+    "source": "dumb-bunny-assets/assets/dumb-bunny.dumb-bunny/dumb-bunny.glb"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "imported",
+    "rig:parts",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.1",
+  "preview": "preview.png"
+}

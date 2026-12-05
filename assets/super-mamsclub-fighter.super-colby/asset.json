@@ -1,0 +1,100 @@
+{
+  "author": "bsommers",
+  "contentId": "30fe315d65130c19d2ffa8b42c2f92ee7de57e45fb9452d53ebdcbe6f01f8319",
+  "description": "Super Colby: rigify skinned rig, 1.7 m tall, faces +Z, clips Running, Walking, _360_Power_Spin_Jump, Angry_Stomp, air_squat",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "40835447cacb7315d7be3a82076f0290e83478045fc26c21bdd78518b33f22b7",
+      "bytes": 1365
+    },
+    {
+      "path": "preview.png",
+      "sha256": "01b5907f96f9ebdfeec1a50a49fcf7a04f5663dc1b82ed6ee5a05f26bca0f7d1",
+      "bytes": 125621
+    },
+    {
+      "path": "super-colby.glb",
+      "sha256": "8f2238d717eacf395721edee1ab3c5b9c66bde2a70efbf9b74e6ce3b1b98c5bf",
+      "bytes": 21964580
+    },
+    {
+      "path": "views/pose.png",
+      "sha256": "9757a9ce0d17ace9cd3d557d457a97398cb57f74b09072be7389360a25297fe1",
+      "bytes": 105828
+    }
+  ],
+  "format": "glb",
+  "hash": "30fe315d65130c19d2ffa8b42c2f92ee7de57e45fb9452d53ebdcbe6f01f8319",
+  "id": "super-mamsclub-fighter.super-colby",
+  "license": "CC-BY-4.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "colbdysseus/assets/meshy/LICENSE.md: CC-BY-4.0. Attribution: character model by Bill Sommers, generated with Meshy AI from the author's artwork"
+    ],
+    "redistribute": true,
+    "spdx": "CC-BY-4.0",
+    "status": "verified",
+    "attribution": {
+      "required": true,
+      "text": "Character model by Bill Sommers, generated with Meshy AI from the author's artwork. CC-BY-4.0.",
+      "url": "https://github.com/bsommers/colbdysseus"
+    }
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 0.633,
+        "file": "super-colby.glb",
+        "name": "Running"
+      },
+      {
+        "duration": 1.033,
+        "file": "super-colby.glb",
+        "name": "Walking"
+      },
+      {
+        "duration": 3.033,
+        "file": "super-colby.glb",
+        "name": "_360_Power_Spin_Jump"
+      },
+      {
+        "duration": 8,
+        "file": "super-colby.glb",
+        "name": "Angry_Stomp"
+      },
+      {
+        "duration": 1.867,
+        "file": "super-colby.glb",
+        "name": "air_squat"
+      }
+    ],
+    "format": "glb",
+    "materials": 3,
+    "rig": {
+      "bones": 45,
+      "skeletonHash": "fefeeb88f2a3cb16dfcdab84244b3033e666763fb5a1570359b33e0ef7fd160f",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 11387,
+    "verts": 12069
+  },
+  "name": "Super Colby",
+  "provenance": {
+    "source": "colbdysseus/assets/meshy/Meshy_AI_SuperColby_20261121_animated_blender_rigify_basic_human_All_animation.glb"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "imported",
+    "rig:rigify",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.3",
+  "preview": "preview.png"
+}

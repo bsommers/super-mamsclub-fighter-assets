@@ -1,0 +1,85 @@
+{
+  "author": "bsommers",
+  "contentId": "7540e1377c40782f1b68c87719a168256f08b42d46fd51e3242460735fd19b7a",
+  "description": "Kujo: Cujo's evil twin and final boss: darker brindle coat, black cape with a red lining, spiked collar, glowing red eyes, fangs. skinned skinned rig, 1.95 m tall, faces +Z, clips idle, walk, win",
+  "files": [
+    {
+      "path": "SOURCE.md",
+      "sha256": "4e7c0e548de0019a71b0cd5a90fb6112b50166a1553ced77816a897c47ebafc0",
+      "bytes": 911
+    },
+    {
+      "path": "kujo.glb",
+      "sha256": "eac3f4a63a134b649f50e50f9688a89f164c6f71fe9ccb04784cd23a941cc540",
+      "bytes": 1333044
+    },
+    {
+      "path": "preview.png",
+      "sha256": "f5a884764366e0f70d73223064e771e3f75a5a794d681340c97388c4f807c1df",
+      "bytes": 88064
+    },
+    {
+      "path": "views/pose.png",
+      "sha256": "073cfe42d3dd1714a3f3436f4c289cbf92f9170b22bb1024e8d85afb3deaeb91",
+      "bytes": 88180
+    }
+  ],
+  "format": "glb",
+  "hash": "7540e1377c40782f1b68c87719a168256f08b42d46fd51e3242460735fd19b7a",
+  "id": "super-mamsclub-fighter.kujo",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Procedural model built by game-factory build-character-glb.mjs from tools/assets/specs/kujo.json (original, CC0)"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "self-owned"
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 1.2,
+        "file": "kujo.glb",
+        "name": "idle"
+      },
+      {
+        "duration": 1,
+        "file": "kujo.glb",
+        "name": "walk"
+      },
+      {
+        "duration": 1.6,
+        "file": "kujo.glb",
+        "name": "win"
+      }
+    ],
+    "format": "glb",
+    "materials": 14,
+    "rig": {
+      "bones": 22,
+      "skeletonHash": "075e8ed968e1a55c49f542d2dac603e6fbbe1092238faddc9f8e0a5add06cb54",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 33808,
+    "verts": 19617
+  },
+  "name": "Kujo",
+  "provenance": {
+    "source": "tools/assets/specs/kujo.json via game-factory build-character-glb.mjs"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "fighter",
+    "glb",
+    "procedural",
+    "rig:skinned",
+    "super-mamsclub-fighter"
+  ],
+  "type": "model",
+  "version": "1.0.2",
+  "preview": "preview.png"
+}
